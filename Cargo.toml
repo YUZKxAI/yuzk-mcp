@@ -1,8 +1,8 @@
 [package]
 name = "yuzk-mcp"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
-description = "Single-binary Rust MCP server and CLI for YUZK.AI (theories, open-source agent repos, and role prompts)"
+description = "Single-binary Rust MCP server (tools, resources, prompts) and CLI for YUZK.AI"
 license = "MIT"
 repository = "https://github.com/YUZKxAI/yuzk-mcp"
 homepage = "https://yuzk.ai"
