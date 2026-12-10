@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    uses: YUZKxAI/.github/.github/workflows/rust-ci.yml@main
+    with:
+      working-directory: '.'
+      check-fmt: true
+      run-clippy: true
+      run-tests: true
