@@ -4,7 +4,13 @@ Single-binary Rust MCP server (`stdio`: Tools, Resources, Prompts) and CLI for [
 
 ## Installation
 
-Download prebuilt binaries for macOS (`aarch64-apple-darwin`), Linux (`x86_64-unknown-linux-gnu`), or Windows (`x86_64-pc-windows-msvc`) from [GitHub Releases](https://github.com/YUZKxAI/yuzk-mcp/releases), or build from source:
+Install via Homebrew (macOS Apple Silicon & Linux x86_64):
+
+```bash
+brew install yuzkxai/tap/yuzk-mcp
+```
+
+Or download prebuilt binaries for macOS (`aarch64-apple-darwin`), Linux (`x86_64-unknown-linux-gnu`), or Windows (`x86_64-pc-windows-msvc`) from [GitHub Releases](https://github.com/YUZKxAI/yuzk-mcp/releases), or build from source:
 
 ```bash
 cargo install --git https://github.com/YUZKxAI/yuzk-mcp
